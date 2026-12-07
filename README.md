@@ -27,6 +27,7 @@
 				<li><b>32-bit Microchip MCUs:</b> Scaled up performance using <b>PIC32MX</b> and high-speed <b>PIC32MZ</b>.</li>
 				<li><b>ARM Cortex-M Ecosystem:</b> Shifted architecture to STMicroelectronics, mastering <b>STM32F4</b>, <b>STM32F7</b>, 
 					and the ultra-high-performance <b>STM32H7</b>.</li>
+				<li><b>Raspberry Pi:</b> RPI2, RSP3, RPI4.</li>
 			</ul>
 		</div>
 		<hr>
